@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stars</title>
+  <style>
+    body { background: #000; height: 100vh; margin: 0; position: relative; overflow: hidden; }
+    .star { width: 4px; height: 4px; background: white; border-radius: 50%; position: absolute; animation: twinkle 2s infinite; }
+    @keyframes twinkle { 0%,100% { opacity: 0.3; } 50% { opacity: 1; } }
+  </style>
+</head>
+<body>
+  <div class="star" style="top:20%;left:30%;animation-delay:0s;"></div>
+  <div class="star" style="top:40%;left:60%;animation-delay:0.5s;"></div>
+  <div class="star" style="top:70%;left:80%;animation-delay:1s;"></div>
+  <div class="star" style="top:50%;left:20%;animation-delay:1.5s;"></div>
+</body>
+</html>
